@@ -1,0 +1,150 @@
+<section class="oe_container">
+
+    <div class="oe_row oe_spaced" style="text-align:center; padding: 20px 0;">
+        <img src="icon.png" style="width:84px;height:84px;border-radius:50%;" alt="ACH Alchemical Code"/>
+        <h1 style="margin-top:10px;">Second Salesman</h1>
+        <h4 style="color:#8B5E34;">Add a second salesperson to your sales orders and quotes</h4>
+    </div>
+
+    <!-- ==================== FEATURE GRID ==================== -->
+    <div class="oe_row oe_spaced">
+        <table style="width:100%; text-align:center;">
+            <tr>
+                <td>Second salesperson field</td>
+                <td>Shown on the quote/order PDF</td>
+                <td>Zero configuration</td>
+                <td>Odoo 17</td>
+            </tr>
+        </table>
+    </div>
+
+    <h2 style="text-align:center; margin-top:30px;">Split credit for a sale between two salespeople</h2>
+    <p style="text-align:center; color:#555;">Many teams work sales in pairs &#8212; a senior rep supporting a
+        junior one, or an account manager working with a specialist. Odoo only tracks a single Salesperson
+        on a sales order. This module adds a Second Salesman field, right next to Odoo's own Salesperson, and
+        prints it on the quote/order report so both names show up on the document your customer receives.</p>
+
+    <!-- ==================== FEATURE BLOCKS ==================== -->
+    <div class="oe_row oe_spaced">
+        <table style="width:100%;">
+            <tr>
+                <td style="width:50%; vertical-align:top; padding:15px;">
+                    <h3>&#128101; Second Salesman field</h3>
+                    <p>A new field appears right under Salesperson, in the Other Info tab of every sales
+                        order &#8212; pick any internal user, the same way you pick the primary salesperson.</p>
+                </td>
+                <td style="width:50%; vertical-align:top; padding:15px;">
+                    <h3>&#128196; On the printed report</h3>
+                    <p>When a Second Salesman is set, the quote/order PDF shows a "Second Salesperson" block
+                        with their name and contact details, right beside the standard Salesperson block.</p>
+                </td>
+            </tr>
+            <tr>
+                <td style="width:50%; vertical-align:top; padding:15px;">
+                    <h3>&#9989; Works with your existing flow</h3>
+                    <p>No new menus, no new model to maintain &#8212; it simply extends the sales order form
+                        and the standard sale report you already use.</p>
+                </td>
+                <td style="width:50%; vertical-align:top; padding:15px;">
+                    <h3>&#128274; Optional, never required</h3>
+                    <p>Leave the field empty and everything behaves exactly like stock Odoo &#8212; the extra
+                        block only appears on the report once a second salesperson is actually set.</p>
+                </td>
+            </tr>
+        </table>
+    </div>
+
+    <!-- ==================== HOW IT WORKS ==================== -->
+    <h2 style="text-align:center; margin-top:30px;">How it works</h2>
+    <table style="width:100%;">
+        <tr>
+            <td style="width:5%; font-size:22px; font-weight:bold; color:#8B5E34;">1</td>
+            <td><strong>Open a quotation</strong><br/>On the Other Info tab, set the Second Salesman field
+                next to the regular Salesperson.</td>
+        </tr>
+        <tr>
+            <td style="width:5%; font-size:22px; font-weight:bold; color:#8B5E34;">2</td>
+            <td><strong>Confirm the order</strong><br/>Keep working exactly as you normally would &#8212;
+                nothing else changes about the sales flow.</td>
+        </tr>
+        <tr>
+            <td style="width:5%; font-size:22px; font-weight:bold; color:#8B5E34;">3</td>
+            <td><strong>Print the quote or order</strong><br/>The PDF report now shows both salespeople, side
+                by side, with the second salesperson's name and email.</td>
+        </tr>
+    </table>
+
+    <!-- ==================== SCREENSHOTS ==================== -->
+    <h2 style="text-align:center; margin-top:30px;">See it in Odoo 17</h2>
+    <table style="width:100%;">
+        <tr>
+            <td style="width:50%; padding:10px;">
+                <img src="screenshot_form.png" style="width:100%; border:1px solid #ddd;"
+                     alt="Confirmed sales order in Odoo 17 showing the Second Salesman field set to Marc Demo, next to the Salesperson field, in the Other Info tab"/>
+                <p style="text-align:center; color:#777;">Second Salesman field on a confirmed sales order</p>
+            </td>
+            <td style="width:50%; padding:10px;">
+                <img src="screenshot_report.png" style="width:100%; border:1px solid #ddd;"
+                     alt="Printed sales order PDF report showing a Second Salesperson block with the name and email next to the standard Salesperson block"/>
+                <p style="text-align:center; color:#777;">Second Salesperson printed on the order PDF</p>
+            </td>
+        </tr>
+    </table>
+
+    <!-- ==================== WHY THIS MODULE ==================== -->
+    <h2 style="text-align:center; margin-top:30px;">Why this module</h2>
+    <table style="width:100%;">
+        <tr>
+            <td style="width:5%; color:green; font-weight:bold;">&#10003;</td>
+            <td><strong>Built for teams that sell in pairs.</strong> Give credit and visibility to both
+                people involved in closing a deal.</td>
+        </tr>
+        <tr>
+            <td style="width:5%; color:green; font-weight:bold;">&#10003;</td>
+            <td><strong>Shows up where your customer looks.</strong> Not just an internal field &#8212; it's
+                printed right on the quote/order document.</td>
+        </tr>
+        <tr>
+            <td style="width:5%; color:green; font-weight:bold;">&#10003;</td>
+            <td><strong>Lightweight.</strong> One field, one report block &#8212; no extra models, no extra
+                menus, no performance overhead.</td>
+        </tr>
+    </table>
+
+    <!-- ==================== REQUIREMENTS ==================== -->
+    <h2 style="text-align:center; margin-top:30px;">Requirements</h2>
+    <table style="width:100%; border-collapse:collapse;">
+        <tr style="border-bottom:1px solid #ddd;">
+            <td style="padding:6px; font-weight:bold;">Odoo version</td>
+            <td style="padding:6px;">17.0 (Community or Enterprise)</td>
+        </tr>
+        <tr style="border-bottom:1px solid #ddd;">
+            <td style="padding:6px; font-weight:bold;">Dependencies</td>
+            <td style="padding:6px;">Sales (sale_management)</td>
+        </tr>
+        <tr style="border-bottom:1px solid #ddd;">
+            <td style="padding:6px; font-weight:bold;">Interface language</td>
+            <td style="padding:6px;">English</td>
+        </tr>
+    </table>
+
+    <!-- ==================== FAQ ==================== -->
+    <h2 style="text-align:center; margin-top:30px;">Frequently asked questions</h2>
+    <p><strong>Does the second salesperson need to be a salesperson-only user?</strong><br/>No, it can be any
+        internal user with access to Sales.</p>
+    <p><strong>Does the block appear on the report if I don't set a second salesman?</strong><br/>No &#8212;
+        the extra block only renders once a Second Salesman is actually set on the order.</p>
+    <p><strong>Does this replace Odoo's built-in Salesperson field?</strong><br/>No, it's added alongside it
+        &#8212; the original Salesperson field and its behavior (commissions, teams, filters) are untouched.</p>
+
+    <!-- ==================== FIXED FOOTER — DO NOT CHANGE ==================== -->
+    <div class="oe_row oe_spaced" style="text-align:center; margin-top:40px; padding-top:20px; border-top:1px solid #eee;">
+        <img src="icon.png" style="width:48px;height:48px;border-radius:50%;" alt="ACH Alchemical Code"/>
+        <p style="font-weight:bold; margin-top:8px;">ACH Alchemical Code</p>
+        <p style="color:#777;">
+            Questions before you buy, or need support after installing?<br/>
+            Contact us: mikealquimia@gmail.com
+        </p>
+    </div>
+
+</section>
