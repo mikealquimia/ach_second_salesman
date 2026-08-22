@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="ach_sale_order_report_second_salesman" inherit_id="sale.report_saleorder_document">
+        <xpath expr="//div[@id='informations']" position="inside">
+            <div t-if="doc.second_salesman" class="col">
+                <strong>Second Salesperson</strong>
+                <div t-field="doc.second_salesman"/>
+                <div t-field="doc.second_salesman.partner_id.mobile"/>
+                <div t-field="doc.second_salesman.partner_id.email"/>
+            </div>
+        </xpath>
+    </template>
+</odoo>
